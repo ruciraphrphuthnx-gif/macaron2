@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>จองโต๊ะ — Sweet cute magaron</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+  <img 
+    src="https://scontent.xx.fbcdn.net/v/t1.15752-9/623380352_1827375314618504_101990406669069139_n.png?_nc_cat=104&ccb=1-7&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOmNvbnRyb2wiXX0%3D&_nc_ohc=UF3aBKN5FG4Q7kNvwHmUqn5&_nc_oc=AdmghvdoFY-k4JOtUutrGWlQSl_s-MvkB7UG6KJLKflpgL8n_BQWKI1aQ3XL9_Z0Xvh7L6jf1JO6mUL4HoZVz_Ri&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.xx&oh=03_Q7cD4gHLX7-eYnbzR1rg_Rn7TYEtXQUl1gfGzVlAx8w17mpoaw&oe=69A6876E"
+    class="logo"
+    alt="Sweet Cute Macaron Logo"
+  >
+  <span>Sweet cute magaron</span>
+</a>
+
+      <a class="brand" href="index.html"></a>
+      <nav class="nav">
+        <a href="index.html">หน้าแรก</a>
+        <a href="menu.html">เมนูมาการอง</a>
+        <a href="menudrink.html">เมนูเครื่องดื่ม</a>
+        <a href="booking.html" class="btn-primary">จองโต๊ะ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="booking-section">
+      <h1>จองโต๊ะล่วงหน้า</h1>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-row">
+          <label>ชื่อผู้จอง</label>
+          <input type="text" id="name" required />
+        </div>
+
+        <div class="form-row">
+          <label>วันที่</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div class="form-row">
+          <label>เวลา</label>
+          <input type="time" id="time" required />
+        </div>
+
+        <div class="form-row">
+          <label>จำนวนที่นั่ง</label>
+          <input type="number" id="guests" min="1" max="20" value="2" required />
+        </div>
+
+        <div class="form-row">
+          <label>เบอร์ติดต่อ</label>
+          <input type="tel" id="phone" required placeholder="08xxxxxxxx" />
+        </div>
+
+        <button type="submit" class="btn-primary">ยืนยันการจอง</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Sweet cute magaron</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
